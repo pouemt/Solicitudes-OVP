@@ -1,39 +1,6 @@
 <?xml version="1.0" encoding="utf-8" ?>
 <kml xmlns="http://www.opengis.net/kml/2.2">
 <Document id="root_doc">
-<Schema name="ocupaciones_tramos" id="ocupaciones_tramos">
-	<SimpleField name="servei" type="string"></SimpleField>
-	<SimpleField name="tecnic" type="string"></SimpleField>
-	<SimpleField name="contratista" type="string"></SimpleField>
-	<SimpleField name="cap_obra" type="string"></SimpleField>
-	<SimpleField name="emplazamiento" type="string"></SimpleField>
-	<SimpleField name="descripcion" type="string"></SimpleField>
-	<SimpleField name="tipo_obra" type="string"></SimpleField>
-	<SimpleField name="observaciones" type="string"></SimpleField>
-	<SimpleField name="condicions_mobilitat" type="string"></SimpleField>
-	<SimpleField name="f_inicio" type="string"></SimpleField>
-	<SimpleField name="f_fin" type="string"></SimpleField>
-	<SimpleField name="ID" type="int"></SimpleField>
-	<SimpleField name="estado_geo" type="string"></SimpleField>
-</Schema>
 <Folder><name>ocupaciones_tramos</name>
-  <Placemark id="ocupaciones_tramos.1">
-	<ExtendedData><SchemaData schemaUrl="#ocupaciones_tramos">
-		<SimpleData name="servei">PRIVAT</SimpleData>
-		<SimpleData name="tecnic"></SimpleData>
-		<SimpleData name="contratista"></SimpleData>
-		<SimpleData name="cap_obra"></SimpleData>
-		<SimpleData name="emplazamiento">Andrea Doria, 51</SimpleData>
-		<SimpleData name="descripcion"></SimpleData>
-		<SimpleData name="tipo_obra">Acera Son Dureta</SimpleData>
-		<SimpleData name="observaciones"></SimpleData>
-		<SimpleData name="condicions_mobilitat">S'han de mantenir al manco 2 carrils en sentit oest. Això implica que la tanca o cons no poden sobresortir més de 75 cm de la vorera</SimpleData>
-		<SimpleData name="f_inicio">20261026</SimpleData>
-		<SimpleData name="f_fin">20261214</SimpleData>
-		<SimpleData name="ID">164</SimpleData>
-		<SimpleData name="estado_geo">EXACTO</SimpleData>
-	</SchemaData></ExtendedData>
-      <Point><coordinates>2.6221716,39.5718376,0</coordinates></Point>
-  </Placemark>
 </Folder>
 </Document></kml>
